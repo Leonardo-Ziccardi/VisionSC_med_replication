@@ -1,0 +1,34 @@
+# --- Sensitive patient data (DO NOT push to GitHub) ---
+raw_data/
+data/my_*.csv
+*.xlsx
+*.xls
+
+# --- Python virtual environments ---
+venv/
+.venv/
+env/
+.conda/
+
+# --- Python cache and compiled files ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Operating System files ---
+.DS_Store
+Thumbs.db
